@@ -1,0 +1,47 @@
+# Build output
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+/packages/
+*.nupkg
+
+# IDEs
+.idea/
+.vs/
+.vscode/
+*.user
+*.suo
+*.DotSettings.user
+riderModule.iml
+/_ReSharper.Caches/
+
+# Test output
+TestResults/
+
+# Local app data written at runtime. FinBud now keeps these in the per-user data folder
+# (~/.local/share/FinBud or %APPDATA%\FinBud); this is a safety net for older copies.
+*.bak
+configs.json
+overrides.json
+categories.json
+budget.json
+receipts.json
+backups/
+receipts/
+imgui.ini
+
+# Bank exports and spreadsheets, any case (the synthetic test CSVs stay tracked)
+*.[cC][sS][vV]
+!FinBud.Tests/TestData/**
+*.[oO][dD][sS]
+*.[xX][lL][sS][xX]
+*.[xX][lL][sS]
+*.[xX][lL][sS][mM]
+
+# Loose receipt images or PDFs at the repo root (any case: phones save .JPG)
+/*.[pP][nN][gG]
+/*.[jJ][pP][gG]
+/*.[jJ][pP][eE][gG]
+/*.[bB][mM][pP]
+/*.[pP][dD][fF]

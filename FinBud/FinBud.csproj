@@ -1,0 +1,58 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net10.0</TargetFramework>
+        <AssemblyName>FinBud</AssemblyName>
+        <RootNamespace>FinBud</RootNamespace>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+      <PackageReference Include="StbImageSharp" Version="2.30.16" />
+      <PackageReference Include="StbImageWriteSharp" Version="1.16.7" />
+    </ItemGroup>
+
+    <!--
+      Vendored from Pulsar4X (Pulsar4X.Client/Libs):
+        ImGui.NET 1.92.7.1 (behindcurtain3/ImGui.NET v1.92.7, no docking) + cimgui 1.92.7
+        SDL3-CS 3.4.2.0 (edwardgushchin) + SDL 3.5.0 natives
+      Official NuGet ImGui.NET stops at 1.91.6.1 and can't drive the 1.92 renderer backend.
+    -->
+    <ItemGroup>
+      <Reference Include="ImGui.NET">
+        <HintPath>Libs\ImGui.NET.dll</HintPath>
+      </Reference>
+      <Reference Include="SDL3-CS">
+        <HintPath>Libs\SDL3-CS.dll</HintPath>
+      </Reference>
+    </ItemGroup>
+
+    <ItemGroup Condition=" '$([System.Runtime.InteropServices.RuntimeInformation]::IsOSPlatform($([System.Runtime.InteropServices.OSPlatform]::Linux)))' ">
+      <Content Include="Libs\linux-x64\*">
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        <Link>%(Filename)%(Extension)</Link>
+      </Content>
+    </ItemGroup>
+    <ItemGroup Condition=" '$([System.Runtime.InteropServices.RuntimeInformation]::IsOSPlatform($([System.Runtime.InteropServices.OSPlatform]::Windows)))' ">
+      <Content Include="Libs\win-x64\*">
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        <Link>%(Filename)%(Extension)</Link>
+      </Content>
+    </ItemGroup>
+
+    <ItemGroup>
+      <Content Include="Resources\*.bmp">
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </Content>
+    </ItemGroup>
+
+    <ItemGroup>
+      <EmbeddedResource Include="Seed\seed-categories.json" LogicalName="FinBud.Seed.seed-categories.json" />
+      <EmbeddedResource Include="Seed\seed-filters.json" LogicalName="FinBud.Seed.seed-filters.json" />
+    </ItemGroup>
+
+</Project>

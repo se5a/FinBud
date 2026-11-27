@@ -1,0 +1,53 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+
+  <!-- Compile the data layer directly so tests don't need SDL/ImGui natives or a display. -->
+  <ItemGroup>
+    <Compile Include="..\FinBud\Database.cs" Link="Database.cs" />
+    <Compile Include="..\FinBud\Overrides.cs" Link="Overrides.cs" />
+    <Compile Include="..\FinBud\SafeFile.cs" Link="SafeFile.cs" />
+    <Compile Include="..\FinBud\Categories.cs" Link="Categories.cs" />
+    <Compile Include="..\FinBud\CategoryEdit.cs" Link="CategoryEdit.cs" />
+    <Compile Include="..\FinBud\Budget.cs" Link="Budget.cs" />
+    <Compile Include="..\FinBud\BudgetWeekly.cs" Link="BudgetWeekly.cs" />
+    <Compile Include="..\FinBud\PayCalculator.cs" Link="PayCalculator.cs" />
+    <Compile Include="..\FinBud\SankeyData.cs" Link="SankeyData.cs" />
+    <Compile Include="..\FinBud\SankeyLayout.cs" Link="SankeyLayout.cs" />
+    <Compile Include="..\FinBud\ReceiptOcr.cs" Link="ReceiptOcr.cs" />
+    <Compile Include="..\FinBud\ReceiptParser.cs" Link="ReceiptParser.cs" />
+    <Compile Include="..\FinBud\ReceiptMatcher.cs" Link="ReceiptMatcher.cs" />
+    <Compile Include="..\FinBud\Receipts.cs" Link="Receipts.cs" />
+    <Compile Include="..\FinBud\DataFolder.cs" Link="DataFolder.cs" />
+    <Compile Include="..\FinBud\DefaultSeed.cs" Link="DefaultSeed.cs" />
+    <Compile Include="..\FinBud\ReceiptImages.cs" Link="ReceiptImages.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="StbImageSharp" Version="2.30.16" />
+    <PackageReference Include="StbImageWriteSharp" Version="1.16.7" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="4.0.1">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="TestData\*.csv" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+    <ItemGroup>
+      <EmbeddedResource Include="..\FinBud\Seed\seed-categories.json" LogicalName="FinBud.Seed.seed-categories.json" />
+      <EmbeddedResource Include="..\FinBud\Seed\seed-filters.json" LogicalName="FinBud.Seed.seed-filters.json" />
+    </ItemGroup>
+
+</Project>

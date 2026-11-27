@@ -1,0 +1,158 @@
+[
+  {
+    "EntityName": "Groceries",
+    "PayeeRegexString": "\\b(?:countdown\\b|woolworths\\b|new\\s*world\\b|pak\\s*'?\\s*n\\s*'?\\s*save\\b|fresh\\s*choice\\b|four\\s*square\\b)",
+    "MemoRegexString": "",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Vehicle",
+    "PayeeRegexString": "\\b(?:vinz\\b|vtnz\\b|bridgestone\\b|repco\\b|supercheap\\s*auto\\b|nz\\s*transport\\s*agency\\b)",
+    "MemoRegexString": "",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Gas",
+    "PayeeRegexString": "\\b(?:bp\\s*connect\\b|z\\s*energy\\b|mobil\\b|caltex\\b|gull\\b|waitomo\\s*(?:fuel|petroleum|petrol)\\b)",
+    "MemoRegexString": "",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "EatOut",
+    "PayeeRegexString": "\\b(?:domino'?s\\b|mcdonald'?s\\b|kfc\\b|burger\\s*king\\b|subway\\b|pizza\\s*hut\\b|hell\\s*pizza\\b|burger\\s*fuel\\b|starbucks\\b)",
+    "MemoRegexString": "",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Drink",
+    "PayeeRegexString": "\\b(?:liquorland\\b|super\\s*liquor\\b|thirsty\\s*liquor\\b)",
+    "MemoRegexString": "",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Investments",
+    "PayeeRegexString": "\\b(?:sharesies\\b|hatch\\s*invest\\b|invest\\s*now\\b|kernel\\s*wealth\\b)",
+    "MemoRegexString": "",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Phone",
+    "PayeeRegexString": "\\b(?:vodafone\\b|one\\s*nz\\b|spark\\s*(?:nz|new\\s*zealand)\\b|2\\s*degrees\\b|skinny\\s*(?:mobile|broadband)\\b)",
+    "MemoRegexString": "",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Power",
+    "PayeeRegexString": "\\b(?:mercury\\s*(?:energy|nz)\\b|meridian\\s*energy\\b|genesis\\s*energy\\b|contact\\s*energy\\b|powershop\\b|electric\\s*kiwi\\b)",
+    "MemoRegexString": "",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Insurance",
+    "PayeeRegexString": "\\b(?:lantern\\s*insurance\\b|aa\\s*insurance\\b|ami\\s*insurance\\b|state\\s*insurance\\b|tower\\s*insurance\\b|southern\\s*cross\\s*(?:health|insurance)\\b)",
+    "MemoRegexString": "",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Housing",
+    "PayeeRegexString": "\\b(?:mitre\\s*10\\b|bunnings\\b)",
+    "MemoRegexString": "",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Living Expenses",
+    "PayeeRegexString": "\\b(?:the\\s*warehouse\\b|kmart\\b|farmers\\s*(?:trading|department\\s*store)\\b|chemist\\s*warehouse\\b)",
+    "MemoRegexString": "",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Luxuries",
+    "PayeeRegexString": "\\b(?:netflix\\b|spotify\\b|disney\\s*(?:\\+|plus\\b)|neon\\s*tv\\b|youtube\\b)",
+    "MemoRegexString": "",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Transport",
+    "PayeeRegexString": "\\b(?:uber\\b(?!\\s*eats)|air\\s*nz\\b|air\\s*new\\s*zealand\\b|jetstar\\b|at\\s*hop\\b|snapper\\s*(?:card|top\\s*-?\\s*up)\\b)",
+    "MemoRegexString": "",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Groceries",
+    "PayeeRegexString": "",
+    "MemoRegexString": "\\b(?:countdown\\b|woolworths\\b|new\\s*world\\b|pak\\s*'?\\s*n\\s*'?\\s*save\\b|fresh\\s*choice\\b|four\\s*square\\b)",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Vehicle",
+    "PayeeRegexString": "",
+    "MemoRegexString": "\\b(?:vinz\\b|vtnz\\b|bridgestone\\b|repco\\b|supercheap\\s*auto\\b|nz\\s*transport\\s*agency\\b)",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Gas",
+    "PayeeRegexString": "",
+    "MemoRegexString": "\\b(?:bp\\s*connect\\b|z\\s*energy\\b|mobil\\b|caltex\\b|gull\\b|waitomo\\s*(?:fuel|petroleum|petrol)\\b)",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "EatOut",
+    "PayeeRegexString": "",
+    "MemoRegexString": "\\b(?:domino'?s\\b|mcdonald'?s\\b|kfc\\b|burger\\s*king\\b|subway\\b|pizza\\s*hut\\b|hell\\s*pizza\\b|burger\\s*fuel\\b|starbucks\\b)",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Drink",
+    "PayeeRegexString": "",
+    "MemoRegexString": "\\b(?:liquorland\\b|super\\s*liquor\\b|thirsty\\s*liquor\\b)",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Investments",
+    "PayeeRegexString": "",
+    "MemoRegexString": "\\b(?:sharesies\\b|hatch\\s*invest\\b|invest\\s*now\\b|kernel\\s*wealth\\b)",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Phone",
+    "PayeeRegexString": "",
+    "MemoRegexString": "\\b(?:vodafone\\b|one\\s*nz\\b|spark\\s*(?:nz|new\\s*zealand)\\b|2\\s*degrees\\b|skinny\\s*(?:mobile|broadband)\\b)",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Power",
+    "PayeeRegexString": "",
+    "MemoRegexString": "\\b(?:mercury\\s*(?:energy|nz)\\b|meridian\\s*energy\\b|genesis\\s*energy\\b|contact\\s*energy\\b|powershop\\b|electric\\s*kiwi\\b)",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Insurance",
+    "PayeeRegexString": "",
+    "MemoRegexString": "\\b(?:lantern\\s*insurance\\b|aa\\s*insurance\\b|ami\\s*insurance\\b|state\\s*insurance\\b|tower\\s*insurance\\b|southern\\s*cross\\s*(?:health|insurance)\\b)",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Housing",
+    "PayeeRegexString": "",
+    "MemoRegexString": "\\b(?:mitre\\s*10\\b|bunnings\\b)",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Living Expenses",
+    "PayeeRegexString": "",
+    "MemoRegexString": "\\b(?:the\\s*warehouse\\b|kmart\\b|farmers\\s*(?:trading|department\\s*store)\\b|chemist\\s*warehouse\\b)",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Luxuries",
+    "PayeeRegexString": "",
+    "MemoRegexString": "\\b(?:netflix\\b|spotify\\b|disney\\s*(?:\\+|plus\\b)|neon\\s*tv\\b|youtube\\b)",
+    "IgnoreCase": true
+  },
+  {
+    "EntityName": "Transport",
+    "PayeeRegexString": "",
+    "MemoRegexString": "\\b(?:uber\\b(?!\\s*eats)|air\\s*nz\\b|air\\s*new\\s*zealand\\b|jetstar\\b|at\\s*hop\\b|snapper\\s*(?:card|top\\s*-?\\s*up)\\b)",
+    "IgnoreCase": true
+  }
+]
